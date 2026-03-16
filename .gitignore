@@ -1,0 +1,20 @@
+# Build outputs
+build/
+
+# Runtime data (databases/uploads)
+data/
+*.db
+
+# Logs
+*.log
+
+# Certificates (do not commit private keys)
+certs/*.key
+certs/*.crt
+certs/*.pem
+
+# OS files
+.DS_Store
+
+# Legacy seed data
+users.json

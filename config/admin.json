@@ -1,0 +1,7 @@
+{
+  "host": "127.0.0.1",
+  "port": 45454,
+  "tls_enabled": true,
+  "ca_path": "certs/ca.crt",
+  "verify_peer": true
+}

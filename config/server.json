@@ -1,0 +1,12 @@
+{
+  "port": 45454,
+  "log_path": "server.log",
+  "db_path": "data/users.db",
+  "task_db_path": "data/tasks.db",
+  "uploads_path": "data/uploads",
+  "tls_enabled": true,
+  "cert_path": "certs/server.crt",
+  "key_path": "certs/server.key",
+  "ca_path": "certs/ca.crt",
+  "verify_peer": false
+}
